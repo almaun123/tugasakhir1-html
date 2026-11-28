@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN - SMK ALTAN</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background-image: url(pemandangan\ 2.jpg);
+            background-size: cover;
+            background-position: center;
+        }.container {
+            width: 100%;
+            max-width: 380px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }.login-box {
+            width: 100%;
+            background-color: #adff2f; 
+            border: 3px solid #000000;
+            border-radius: 16px;
+            padding: 30px 25px;
+        }.login-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+        }.lingkaran-img {
+            width: 70px;
+            height: 70px;
+            object-fit: cover;
+        }.brand-title {
+            font-size: 24px;
+            font-weight: 800;
+            color: #000000;
+        }.input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 20px;
+        }.input-field {
+            width: 100%;
+            padding: 12px 15px;
+            border: 3px solid #000000;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: 500;
+            background-color: #ffff00; 
+            outline: none;
+        }.btn-masuk {
+            padding: 14px;
+            background-color: #00ffff;
+            border: 3px solid #000000;
+            border-radius: 20px;
+            font-size: 15px;
+            font-weight: bold;
+            padding-right: 135px;
+            padding-left: 135px;
+        }.btn-masuk:hover {
+            background-color: #00e6e6;
+        }.info-box {
+            width: 100%;
+            background: #ffffff;
+            border: 3px solid #000000;
+            border-radius: 16px;
+            padding: 20px;
+        }.info-title {
+            font-size: 1.2rem;
+            color: #000000;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-align: center;
+            border-bottom: 2px dashed #000000;
+            padding-bottom: 8px;
+        }.member-list {
+            padding-left: 20px;
+            color: #000000;
+            line-height: 2;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <div class="login-header">
+                <img src="logosmk.webp" alt="Logo SMK" class="lingkaran-img">
+                <span class="brand-title">SMK ALTAN</span>
+            </div>
+            <form onsubmit="return false;">
+                <div class="input-group">
+                    <input type="text" placeholder="Akun Username" class="input-field" required>
+                    <input type="password" placeholder="Kata Sandi" class="input-field" required>
+                </div>
+                <a href="http://127.0.0.1:3000/main.html?vscode-livepreview=true" class="btn-masuk">Masuk</a>
+
+            </form>
+        </div>
+        <div class="info-box">
+            <h2 class="info-title">Arus Dermaga Group</h2>
+            <ol class="member-list">
+                <li>0102210304 - Almaun Dwi Putra</li>
+                <li>0094586298 - Suci Wati</li>
+                <li>0104602270 - Akmal Qoiru Mufid</li>
+                <li>0103205709 - Veronika Natasya Putri</li>
+            </ol>
+        </div>
+
+    </div>
+
+</body>
+</html>

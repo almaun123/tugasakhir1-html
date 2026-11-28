@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Video</title>
+       <style>
+        * {
+             background-color: aqua;
+        }
+        .tulisan{
+            text-align: center;
+            margin-top: 24px;
+        }.tulisan h1 {
+            font-size: 36px;
+            font-weight: 800;
+        }.tulisan h1 span {
+            font-weight: 400;
+        }.tulisan p {
+            margin-top: 6px;
+            font-size: 16px;
+        }.videowrapper{ 
+              padding-top: 25px;
+              height: auto;
+        }.videowrapper iframe {
+              top: 50;
+              margin-left: 100px;
+              display: block;
+              margin: 0 auto;
+              width: 600px; 
+              height: 300px;
+        }.wadah-tombol {
+            display: flex;
+            justify-content: center; 
+            gap: 60px;               
+            margin-top: 20px;
+        }.tombol{
+            background-color: blue; 
+            color: white;
+            width: 160px; 
+            height: 35px; 
+            border-radius: 50px; 
+            cursor: pointer; 
+            border: none;
+        }
+       </style>
+</head>
+<body>
+    <div class="tulisan">
+              <p><b>Motto Group</b></p>
+              <h1>Arus Dermaga <span>Group</span></h1>
+    </div>
+    <p>
+        <div class="videowrapper">
+            <iframe src="video_6JTFYFd9.mp4" frameborder="20"> </iframe>
+        </div>
+    </p>
+    <div class="wadah-tombol">
+        <a href="http://127.0.0.1:3000/GROUP.html?vscode-livepreview=true" target="_blank">
+            <button class="tombol">Group</button>
+        </a>
+        <a href="http://127.0.0.1:3000/main.html?vscode-livepreview=true" target="_blank">
+            <button class="tombol">Main</button>
+        </a>
+        <a href="http://127.0.0.1:3000/main.html?vscode-livepreview=true" target="_blank">
+            <button class="tombol">Keluar</button>
+        </a>
+    </div>
+</body>
+</html>
